@@ -1,8 +1,8 @@
 
 import java.lang.Math;
 import java.util.Scanner;
-public class s1 {
-    public static void main(String args[]) {
+public class Main {
+    public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         double x = 40075 + sc.nextInt() * 2 * Math.PI;
         System.out.println((int)(x * 10) / 10.0);
