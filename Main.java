@@ -6,5 +6,6 @@ public class Main {
         Scanner sc = new Scanner(System.in);
         double x = 40075 + sc.nextInt() * 2 * Math.PI;
         System.out.println((int)(x * 10) / 10.0);
+        sc.close();
     }
 }
